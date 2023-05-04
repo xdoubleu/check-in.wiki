@@ -55,5 +55,8 @@ Mostly as a reference to myself but might be useful for others too.
 ## Artillery load testing
 1. start database `docker-compose up -d`
 2. start application (only api is tested but need web for creating locations) `yarn dev`
-3. run load tests `yarn workspace api run test:load`
+3. create new locations using web
+4. put the username and passwords for these new locations in the users.csv file of the api/artillery folder
+5. in checkin.yml change maxVusers to match amount of locations that you want to test
+6. run load tests `yarn workspace api run test:load`
 
