@@ -53,6 +53,6 @@ Mostly as a reference to myself but might be useful for others too.
 6. Manually on API: `yarn db:migration-up`
 
 ## Artillery load testing
-1. start api `yarn workspace api run dev`
+1. start api `yarn dev --filter=api`
 2. run load tests `yarn workspace api run test:load`
 
