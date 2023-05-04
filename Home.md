@@ -52,8 +52,8 @@ Mostly as a reference to myself but might be useful for others too.
 5. 
 6. Manually on API: `yarn db:migration-up`
 
-## Artillery load testingµ
+## Artillery load testing
 1. start database `docker-compose up -d`
-2. start api `yarn dev --filter=api`
+2. start application (only api is tested but need web for creating locations) `yarn dev`
 3. run load tests `yarn workspace api run test:load`
 
