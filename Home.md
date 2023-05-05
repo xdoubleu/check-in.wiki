@@ -53,6 +53,7 @@ Mostly as a reference to myself but might be useful for others too.
 6. Manually on API: `yarn db:migration-up`
 
 ## Artillery load testing
+1. Install artillery globally using `yarn -g add artillery`
 1. start database `docker-compose up -d`
 2. start application (only api is tested but need web for creating locations) `yarn dev`
 3. create new locations using web
