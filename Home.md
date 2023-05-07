@@ -59,5 +59,5 @@ Mostly as a reference to myself but might be useful for others too.
 3. create new locations using web
 4. put the username and passwords for these new locations in the users.csv file of the api/artillery folder
 5. in checkin.yml change arrivalCount to match amount of locations that you want to test
-6. run load tests `yarn workspace api run test:load`
+6. run load tests `yarn artillery run apps/api/artillery/checkin.yml`
 
