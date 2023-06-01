@@ -1,5 +1,7 @@
 Old readme, a better wiki will be made later
 
+Add UML diagrams
+
 # Check-In
 
 ## How to run ?
